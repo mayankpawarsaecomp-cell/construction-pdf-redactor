@@ -1,0 +1,51 @@
+filename,predicted_class,confidence,method
+10 (2).pdf,Architectural,0.99,hard_rule:keyword_dominance:8
+10.pdf,Mechanical,0.89,ml
+103.pdf,Electrical,0.795,ml
+107.pdf,Electrical,0.99,hard_rule:keyword_dominance:62
+12.pdf,Architectural,0.99,hard_rule:keyword_dominance:4
+124.pdf,Architectural,0.99,hard_rule:keyword_dominance:14
+141.pdf,Architectural,0.895,ml
+19 (2).pdf,Plumbing,0.99,hard_rule:keyword_dominance:31
+19.pdf,Architectural,0.99,hard_rule:keyword_dominance:10
+23.pdf,Architectural,0.99,hard_rule:keyword_dominance:24
+25R1 OHT Details 26.03.21-OHT.pdf,Plumbing,0.99,hard_rule:keyword_dominance:25
+26.pdf,Plumbing,0.99,hard_rule:keyword_dominance:75
+30 (2).pdf,Plumbing,0.99,hard_rule:keyword_dominance:99
+30.pdf,Architectural,0.99,hard_rule:keyword_dominance:12
+30R5 Toilet Details 02.04.21-PLUMBING DETAILS.pdf,Plumbing,0.99,hard_rule:filename_word:plumbing
+38.pdf,Mechanical,0.99,hard_rule:keyword_dominance:211
+4.pdf,Plumbing,0.99,hard_rule:keyword_dominance:60
+40 Security Cabin-Security Cabin.pdf,Electrical,0.752,ml
+40.pdf,Plumbing,0.99,hard_rule:keyword_dominance:32
+46.pdf,Mechanical,0.99,hard_rule:keyword_dominance:29
+5.pdf,Architectural,0.99,hard_rule:keyword_dominance:8
+54.pdf,Plumbing,0.609,ml
+58.pdf,Architectural,0.99,hard_rule:keyword_dominance:16
+67.pdf,Plumbing,0.818,ml
+8.pdf,Architectural,0.99,hard_rule:keyword_dominance:33
+A-sample-drawing-package-1and2family.pdf,Architectural,0.763,ml
+A1.2 - DEMOLITION PLAN SHEETS.pdf,Architectural,0.823,ml
+E4.1 - ELECTRICAL LOW VOLTAGE NEW WORK PLANS.pdf,Electrical,0.99,hard_rule:filename_word:electrical
+M-1 Mechanical Plan--.pdf,Mechanical,0.99,hard_rule:filename_word:mechanical
+P-NGS-riser-phskc-example-plans.pdf,Plumbing,0.99,hard_rule:keyword_dominance:39
+P-NIST_Reference_Building_Plumbing_Models_Plumbing_Drawings.pdf,Plumbing,0.99,hard_rule:filename_word:plumbing
+Sheets_ FA-102.00 - CONVERTER BUILDING - FIRE ALARM PLAN.pdf,Fire Protection,0.99,hard_rule:filename_word:fire alarm
+[1] 64x60 house plan with4 bedrooms-LAYOUT.pdf,Architectural,0.99,hard_rule:keyword_dominance:16
+[1] One bedroom studio aparments-LAYOUT.pdf,Architectural,0.99,hard_rule:keyword_dominance:16
+[2] A1.1 Ftg & Foundation Plan.pdf,Structural,0.99,hard_rule:keyword_dominance:13
+[3] 64x60 house plan with4 bedrooms-ELEV.pdf,Architectural,0.99,hard_rule:keyword_dominance:18
+[3] FA5.02 FIRE ALARM 2ND FLOOR PLAN.pdf,Fire Protection,0.99,hard_rule:filename_word:fire alarm
+[7] A3.1 Building Sections.pdf,Architectural,0.812,ml
+a-Rinker_021.pdf,Architectural,0.917,ml
+a-Rinker_023.pdf,Architectural,0.917,ml
+a-Rinker_041.pdf,Architectural,0.917,ml
+electricalplan.pdf,Electrical,0.99,hard_rule:filename_word:electrical
+fp11.pdf,Architectural,0.99,hard_rule:keyword_dominance:4
+fp6.pdf,Architectural,0.99,hard_rule:keyword_dominance:19
+m-Rinker_062.pdf,Mechanical,0.903,ml
+m-Rinker_067.pdf,Mechanical,0.903,ml
+m2.pdf,Mechanical,0.829,ml
+p-Rinker_074.pdf,Plumbing,0.762,ml
+p14.pdf,Plumbing,0.99,hard_rule:keyword_dominance:65
+s-Rinker_055.pdf,Structural,0.902,ml
